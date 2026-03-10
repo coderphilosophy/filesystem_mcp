@@ -1,0 +1,7 @@
+uv
+fastmcp
+fastapi
+pydantic
+requests
+
+ollama
